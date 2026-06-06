@@ -5,7 +5,7 @@ public class ArkChatDemo {
     public static void main(String[] args) {
         String apiKey = System.getenv("ARK_API_KEY");
         String model = System.getenv("ARK_MODEL");
-        String prompt = "你好啊 show me your code";
+        String prompt = "用 Java 写一个快速排序，并附上简短说明";
 
         if (args.length >= 1 && !args[0].isEmpty()) apiKey = args[0];
         if (args.length >= 2 && !args[1].isEmpty()) model = args[1];
